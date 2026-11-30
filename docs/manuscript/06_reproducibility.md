@@ -18,8 +18,13 @@ export TEMPLATE_REPO_ROOT=/absolute/path/to/template
 uv run --locked --python 3.14 --extra dev python scripts/99_pipeline.py --tier archival
 ```
 
-The pipeline writes ``output/data/compendium.json``,
-``output/reports/{analysis,category_theory,completeness,first_principles_review,figure_validation,source_reconciliation}.json``,
+The pipeline writes `output/data/compendium.json` and the JSON reports
+`output/reports/analysis_report.json`,
+`output/reports/category_theory_report.json`,
+`output/reports/completeness_report.json`,
+`output/reports/first_principles_review.json`,
+`output/reports/figure_validation.json`, and
+`output/reports/source_reconciliation.json`. Other outputs include
 ``output/figures/*.png`` ({{N_FIGURES}} validated figures),
 ``output/dashboard.html``, ``output/data/manuscript_variables.json``,
 ``output/manuscript/`` (token-resolved markdown for PDF), and raw entity exports
@@ -91,7 +96,7 @@ uv run --locked --python 3.14 python -m src.cli provenance songs scarlet_begonia
 | Transition sensitivity | ``output/reports/analysis_report.json`` → ``transition_sensitivity`` plus ``transition_sensitivity.png`` and figure CSV/JSON |
 | Repertoire sensitivity | ``output/reports/analysis_report.json`` → ``statistical_shape.repertoire_topn_sensitivity`` plus ``repertoire_topn_sensitivity.png`` and figure CSV/JSON |
 | Venue identity review | ``output/reports/analysis_report.json`` → ``venue_identity_review`` plus ``venue_identity_review.png`` and figure CSV/JSON |
-| Source provenance | ``scripts/23_export_provenance.py`` → ``output/data/provenance/{provenance.csv,provenance.json,*.csv}`` |
+| Source provenance | ``scripts/23_export_provenance.py`` → `output/data/provenance/` with `provenance.csv`, `provenance.json`, and `*.csv` |
 | External protected-content boundary | ``scripts/24_external_manifests.py`` → pointer-only audio/lyric manifests plus ``pipeline_contract.json``; protected content fields are rejected |
 | Static explorer | ``scripts/25_generate_explorer.py`` → ``output/explorer/index.html`` + ``explorer_data.json`` with URL-state filters, sortable headers, related links, figure metadata, and filtered CSV download |
 | Peer-review dossier | ``scripts/26_peer_review_dossier.py`` → claim-to-artifact map in JSON and Markdown |

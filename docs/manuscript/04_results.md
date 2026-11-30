@@ -276,15 +276,15 @@ followed by ``{{TOP_SONG_2}}'' ({{TOP_SONG_2_COUNT}}) and ``{{TOP_SONG_3}}''
 with community aggregates [@grateful_stats; @reddit_setlist_db].
 
 This ranking is a *repertoire* ranking: it deliberately excludes the generic
-structural segments ``drums'', ``space'', ``jam'', ``tuning'', and
-``feedback'', which are not compositions but recurring set segments. Counted
-as raw slugs they would dominate the corpus — ``drums'' and ``space'' are in
+structural segments “drums”, “space”, “jam”, “tuning”, and
+“feedback”, which are not compositions but recurring set segments. Counted
+as raw slugs they would dominate the corpus — “drums” and “space” are in
 fact the two highest-count performance slugs overall — so including them would
 make the headline ranking true-of-the-data but misleading-as-music. Their
-counts are reported separately rather than discarded (see
-``src/analysis/markers.py`` and the ``segment_marker_counts`` field of
-``analysis\_report.json``); named improvisational pieces such as ``Spanish
-Jam'' are catalogued songs and are *not* treated as generic markers. Of the
+counts are reported separately rather than discarded. See
+`src/analysis/markers.py` and the `segment_marker_counts` field of
+`analysis_report.json`. Named improvisational pieces such as “Spanish Jam”
+are catalogued songs and are *not* treated as generic markers. Of the
 {{ARCHIVAL_SONGS}} catalogued songs, {{N_PERFORMED_IN_CATALOG}} enter the
 performance record ({{CATALOG_COVERAGE_PCT}}\% catalogue coverage) and
 {{N_NEVER_PERFORMED}} are catalogued but never performed in the ingested
