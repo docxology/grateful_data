@@ -6,11 +6,16 @@ The HTML, figures, favicon, and text fonts are included. Typeset mathematics
 uses MathJax 4.0.0 from jsDelivr and requires network access. External
 bibliography links also open their source sites.
 
-This HTML reader uses the manuscript source and archived analysis inputs
-bound by the [render and package receipt](receipt.json). The receipt records
-the authored source and Template revisions, the Stage 04 result, and the
-SHA-256 of the ZIP and its entries. The [published v1.0.0 edition](https://doi.org/10.5281/zenodo.20482026)
-remains available separately.
+This ZIP preserves the HTML rendered from manuscript revision `2663c2d`.
+The receipt records the source and Template revisions, the Stage 04 result,
+and the SHA-256 of the ZIP and its entries.
+[Manuscript source for this ZIP](https://github.com/docxology/grateful_data/tree/2663c2d7373cc1eb646db77caacb3df52fff7265/docs/manuscript) ·
+[Render and package receipt](receipt.json)
+
+Use the publication workflow to render the current manuscript source. The
+published v1.0.0 edition is also available on Zenodo.
+[Publication workflow](../rendering.md#render-and-verify) ·
+[Published v1.0.0 edition](https://doi.org/10.5281/zenodo.20482026)
 
 ## Check or reproduce the archive
 
@@ -21,9 +26,9 @@ From the repository root, check the downloaded ZIP against the
 sha256sum docs/reader/grateful-data-reader.zip
 ```
 
-To recreate the same ZIP, use matching rendered files from the
-[publication workflow](../rendering.md). Run this from the repository root
-and provide the rendered Grateful Data worktree and an unused ZIP destination.
+To recreate the ZIP, use rendered files that match the digests in the
+receipt. Run this from the repository root and provide the rendered Grateful
+Data worktree and an unused ZIP destination.
 
 ```sh
 python - /path/to/rendered/grateful_data /path/to/new-reader.zip <<'PY'

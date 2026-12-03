@@ -43,7 +43,7 @@ layer (reviews, lyric text, exhaustive segue markup) is exhaustive.
 | Layer | Count | Notes |
 | --- | ---: | --- |
 | Personnel | {{ARCHIVAL_PEOPLE}} | Intervals span 1965–1995 (curated) |
-| Songs | {{ARCHIVAL_SONGS}} | Composer/lyricist attribution where known |
+| Song catalogue entries | {{ARCHIVAL_SONGS}} | Includes generic segment markers. Composer/lyricist attribution where known. |
 | Lyric pointers | {{LYRIC_POINTERS_N}} | URL metadata only (no lyric text) |
 | Venues | {{ARCHIVAL_VENUES}} | Geo sidecar at 100% venue coverage |
 | Shows | {{ARCHIVAL_SHOWS}} | gdshowsdb catalog; some setlists empty |
@@ -269,9 +269,9 @@ descriptive chronology with contextual annotation.}
 
 ## Repertoire frequency and co-occurrence
 
-``{{TOP_SONG}}'' leads the {{CORPUS_LABEL}} with {{TOP_SONG_COUNT}} performance rows,
-followed by ``{{TOP_SONG_2}}'' ({{TOP_SONG_2_COUNT}}) and ``{{TOP_SONG_3}}''
-({{TOP_SONG_3_COUNT}}). Figure
+`{{TOP_SONG}}` leads the {{CORPUS_LABEL}} with {{TOP_SONG_COUNT}} performance
+rows, followed by `{{TOP_SONG_2}}` ({{TOP_SONG_2_COUNT}}) and
+`{{TOP_SONG_3}}` ({{TOP_SONG_3_COUNT}}). Figure
 \ref{fig:top_songs} ranks the top {{FIG_TOP_SONGS_N}}; the ordering aligns qualitatively
 with community aggregates [@grateful_stats; @reddit_setlist_db].
 
@@ -284,11 +284,11 @@ make the headline ranking true-of-the-data but misleading-as-music. Their
 counts are reported separately rather than discarded. See
 `src/analysis/markers.py` and the `segment_marker_counts` field of
 `analysis_report.json`. Named improvisational pieces such as “Spanish Jam”
-are catalogued songs and are *not* treated as generic markers. Of the
-{{ARCHIVAL_SONGS}} catalogued songs, {{N_PERFORMED_IN_CATALOG}} enter the
-performance record ({{CATALOG_COVERAGE_PCT}}\% catalogue coverage) and
-{{N_NEVER_PERFORMED}} are catalogued but never performed in the ingested
-snapshot.
+remain in the song repertoire. The full catalogue contains {{ARCHIVAL_SONGS}}
+entries. After excluding generic segment markers from the catalogue,
+{{N_PERFORMED_IN_CATALOG}} entries appear in the performance record
+({{CATALOG_COVERAGE_PCT}}\% coverage) and {{N_NEVER_PERFORMED}} have no
+ingested performance.
 
 <!-- alt: Horizontal bar chart of top fifteen songs by performance count -->
 \begin{figure}[htbp]
@@ -713,8 +713,8 @@ descriptive discography-context summary.}
 
 Figure \ref{fig:mosaic} is the single-page extent artefact: title block,
 analytical panels, context timeline, and a per-layer provenance table. Figure
-\ref{fig:alluvial_composer_song_era} traces the top 40 composer $\to$ song $\to$ era flows by
-performance weight.
+\ref{fig:alluvial_composer_song_era} ranks composer $\to$ song $\to$ era flows
+by performance weight.
 
 <!-- alt: Large multi-panel mosaic summarizing the active compendium tier -->
 \begin{figure}[htbp]
@@ -804,9 +804,9 @@ truth, and several caveats bound their interpretation:
 - **Tour and review coverage are partial.** Most shows lack tour metadata (the
   dominant ``tours_top`` bucket is untagged), and sentiment is computed over a
   curated/maximinus review subset, not a representative sample.
-- **Catalogue coverage.** {{N_NEVER_PERFORMED}} catalogued songs never enter the
-  performance record in this snapshot ({{CATALOG_COVERAGE_PCT}}\% coverage); the
-  catalogue is broader than the performed repertoire.
+- **Catalogue coverage.** Excluding generic segment markers,
+  {{N_NEVER_PERFORMED}} catalogue entries have no ingested performance and
+  {{CATALOG_COVERAGE_PCT}}\% appear in the performance record.
 - **Audit reach.** The recording date cross-check fires only for Internet
   Archive identifiers that encode a date (``gdYYYY-MM-DD``); recordings under
   other identifier schemes are checked for show-resolution but not date

@@ -1,10 +1,12 @@
 # Replay and render the manuscript
 
-Read the [published v1.0.0 manuscript](https://doi.org/10.5281/zenodo.20482026)
-for the archived edition. The HTML tracked in Git under `output/web/`
-is from an earlier run and retains that run’s browser title and reference
-format. Download the [verified HTML reader](reader/README.md) or follow the
-steps below to generate a local reader from the current source.
+The PDF and HTML tracked under `output/pdf/` and `output/web/` come from
+earlier runs. Read the published manuscript or download the verified HTML
+snapshot from an earlier manuscript revision.
+[Published v1.0.0 manuscript](https://doi.org/10.5281/zenodo.20482026) ·
+[Packaged HTML snapshot](reader/README.md)
+
+Follow the steps below to generate the PDF and HTML from the current source.
 
 Use a clean disposable Grateful Data checkout at
 `projects/working/grateful_data` inside the pinned Template checkout. Analysis
