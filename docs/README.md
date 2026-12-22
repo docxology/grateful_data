@@ -11,6 +11,7 @@ provides the overview and citation.
 | [Packaged HTML reader](reader/README.md) | Download a verified web snapshot from an earlier manuscript revision |
 | [Publication guide](rendering.md) | Rebuild and validate the manuscript and figures with the pinned Template |
 | [Publication artifacts](artifacts.md) | Inspect the dashboard, explorer, figure tables, and provenance |
+| [Local data interfaces](api/README.md) | Choose a compendium, export or provenance schema |
 | [Canonical manuscript](manuscript/README.md) | Edit sections, configuration, and BibTeX |
 | [Source bibliography](bibliography.md) | Review the Markdown bibliography consumed by the citation importer |
 | [Archival input record](../data/archival/README.md) | Trace the sources, coverage, and protected-content limits of the retained data |
