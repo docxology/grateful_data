@@ -201,6 +201,22 @@ def test_publication_validator_passes_and_catches_regressions(tmp_path):
     assert "no_raw_markdown_citations_in_rendered_outputs" in failed
 
 
+def test_publication_validator_scans_hydrated_manuscript_tokens(tmp_path):
+    validator = _load_script("20_validate_publication_outputs.py")
+    _write_publication_fixture(tmp_path)
+    (tmp_path / "output" / "manuscript" / "body.md").write_text(
+        "unresolved {{TOKEN}}", encoding="utf-8"
+    )
+
+    report = validator.validate_publication_outputs(tmp_path)
+    checks = {row["name"]: row for row in report["checks"]}
+
+    assert checks["hydrated_manuscript_present"]["ok"] is True
+    assert checks["no_unresolved_tokens"]["ok"] is False
+    assert "scanned" in checks["no_unresolved_tokens"]["detail"]
+    assert "output/manuscript/body.md" in checks["no_unresolved_tokens"]["detail"]
+
+
 def test_release_prep_dry_run_ordering():
     steps = build_steps(
         tier="archival",

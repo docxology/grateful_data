@@ -112,7 +112,18 @@ def _percentile(sorted_values: list[float], pct: float) -> float:
 def summarize_numeric(values: list[int] | tuple[int, ...]) -> NumericSummary:
     """Return robust descriptive statistics for a non-empty or empty sequence."""
     if not values:
-        return NumericSummary(0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0)
+        return NumericSummary(
+            n=0,
+            minimum=0.0,
+            p25=0.0,
+            median=0.0,
+            mean=0.0,
+            p75=0.0,
+            p90=0.0,
+            maximum=0.0,
+            stdev=0.0,
+            iqr=0.0,
+        )
     vals = sorted(float(v) for v in values)
     n = len(vals)
     mean = sum(vals) / n
