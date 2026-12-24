@@ -40,7 +40,8 @@ no mocks.
 The [documentation index](docs/README.md) covers setup, corpus tiers, CLI
 queries, outputs, and offline verification. The [publication guide](docs/rendering.md)
 rebuilds and renders the [canonical manuscript](docs/manuscript/README.md)
-from the checked-in archival snapshot.
+from the checked-in archival snapshot. [CI](.github/workflows/tests.yml) runs
+the documented seed test and coverage gate on pushes and pull requests.
 
 ## What's bundled vs scalable
 

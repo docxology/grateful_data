@@ -50,7 +50,10 @@ def _files_without_pattern(
         text = path.read_text(encoding="utf-8", errors="ignore")
         if regex.search(text):
             hits.append(str(path))
-    return not hits, ", ".join(hits[:10])
+    detail = f"scanned {len(files)} text files"
+    if hits:
+        detail += f"; hits={', '.join(hits[:10])}"
+    return not hits, detail
 
 
 def _check_exists(name: str, path: Path) -> CheckResult:
@@ -77,32 +80,29 @@ def validate_publication_outputs(root: Path = ROOT) -> dict[str, object]:
         _check_exists("peer_review_dossier_exists", reports / "peer_review_dossier.json"),
     ]
 
+    manuscript_files = _text_files(output, ("manuscript/*.md",))
+    checks.append(
+        CheckResult(
+            "hydrated_manuscript_present",
+            bool(manuscript_files),
+            f"scanned {len(manuscript_files)} manuscript files",
+        )
+    )
     text_files = _text_files(
         output,
         (
-            "docs/manuscript/*.md",
+            "manuscript/*.md",
             "web/*.html",
             "dashboard.html",
             "explorer/*.html",
         ),
     )
     ok, detail = _files_without_pattern(text_files, r"\{\{[A-Z0-9_]+\}\}")
-    checks.append(
-        CheckResult(
-            "no_unresolved_tokens",
-            ok,
-            detail=detail or f"scanned {len(text_files)} text files",
-        )
-    )
+    checks.append(CheckResult("no_unresolved_tokens", ok, detail))
+
     rendered_files = _text_files(output, ("web/*.html", "dashboard.html", "explorer/*.html"))
     ok, detail = _files_without_pattern(rendered_files, r"\[@[A-Za-z0-9_:-]+\]")
-    checks.append(
-        CheckResult(
-            "no_raw_markdown_citations_in_rendered_outputs",
-            ok,
-            detail=detail or f"scanned {len(rendered_files)} rendered files",
-        )
-    )
+    checks.append(CheckResult("no_raw_markdown_citations_in_rendered_outputs", ok, detail))
 
     figure_validation_path = reports / "figure_validation.json"
     if figure_validation_path.is_file():

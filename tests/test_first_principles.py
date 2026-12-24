@@ -3,8 +3,11 @@
 from __future__ import annotations
 
 import json
+from pathlib import Path
 
 from src.analysis import first_principles
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def test_claim_evidence_rows_are_complete_and_classified(compendium):
@@ -32,6 +35,16 @@ def test_claim_evidence_rows_are_complete_and_classified(compendium):
             "claim_status",
         }
         assert all(str(value).strip() for value in payload.values())
+
+
+def test_claim_metadata_references_existing_test_files():
+    missing = {
+        claim: metadata["test_file"]
+        for claim, metadata in first_principles.CLAIM_METADATA.items()
+        if metadata["test_file"] != "unmapped"
+        and not (ROOT / metadata["test_file"]).is_file()
+    }
+    assert missing == {}
 
 
 def test_claim_evidence_matrix_matches_rows(compendium):

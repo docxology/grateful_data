@@ -37,7 +37,7 @@ CLAIM_METADATA: dict[str, dict[str, str]] = {
         "manuscript_section": "Data and Scope",
         "figure_filename": "not-applicable",
         "report_key": "analysis_report.json::top_line",
-        "test_file": "tests/test_pipeline_integration.py",
+        "test_file": "tests/test_archival_ground_truth.py",
         "claim_status": "audited-descriptive",
     },
     "Setlist-size distribution": {
@@ -51,7 +51,7 @@ CLAIM_METADATA: dict[str, dict[str, str]] = {
         "manuscript_section": "Repertoire Shape",
         "figure_filename": "top_songs.png",
         "report_key": "analysis_report.json::top_songs",
-        "test_file": "tests/test_stats.py",
+        "test_file": "tests/test_archival_ground_truth.py",
         "claim_status": "audited-descriptive",
     },
     "Concentration metrics": {
@@ -65,7 +65,7 @@ CLAIM_METADATA: dict[str, dict[str, str]] = {
         "manuscript_section": "Transitions and Segues",
         "figure_filename": "transition_matrix.png",
         "report_key": "analysis_report.json::transition_significance",
-        "test_file": "tests/test_transitions.py",
+        "test_file": "tests/test_analysis.py",
         "claim_status": "audited-model",
     },
     "Explicit segue structure": {
@@ -93,7 +93,7 @@ CLAIM_METADATA: dict[str, dict[str, str]] = {
         "manuscript_section": "Categorical Model",
         "figure_filename": "functor_cardinalities.png",
         "report_key": "category_theory_report.json",
-        "test_file": "tests/test_category_theory.py",
+        "test_file": "tests/test_cattheory.py",
         "claim_status": "audited-formalization",
     },
     "Venue geography": {
@@ -107,14 +107,14 @@ CLAIM_METADATA: dict[str, dict[str, str]] = {
         "manuscript_section": "External Pointer Overlays",
         "figure_filename": "lyric_themes.png",
         "report_key": "analysis_report.json::lyrics_reviews",
-        "test_file": "tests/test_lyric_enrichment.py",
+        "test_file": "tests/test_new_models_and_analyses.py",
         "claim_status": "pointer-only-limited",
     },
     "Historical and archival context": {
         "manuscript_section": "Related Work and Archival Context",
         "figure_filename": "context_timeline.png",
         "report_key": "bibliography_report.json",
-        "test_file": "tests/test_fetch_bibliography.py",
+        "test_file": "tests/test_fetch_adapters.py",
         "claim_status": "citation-supported",
     },
 }

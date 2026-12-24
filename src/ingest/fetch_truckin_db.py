@@ -55,12 +55,12 @@ def parse_truckin_database(
         rows = conn.execute(
             """
             SELECT
+                c.id AS concert_id,
                 c.date AS show_date,
                 v.name AS venue_name,
                 v.city AS city,
                 v.state AS state,
                 sl.id AS setlist_id,
-                sl.notes AS set_notes,
                 s.title AS song_title,
                 ss."order" AS position,
                 ss.transition AS segue
@@ -79,7 +79,8 @@ def parse_truckin_database(
     venues: dict[str, Venue] = {}
     songs: dict[str, Song] = {}
     perfs: list[Performance] = []
-    by_setlist: dict[int, list[tuple[str, str, bool, int, int]]] = defaultdict(list)
+    by_setlist: dict[int, list[tuple[str, str, bool, int]]] = defaultdict(list)
+    setlists_by_concert: dict[int, set[int]] = defaultdict(set)
 
     for row in rows:
         show_date = _date.fromisoformat(str(row["show_date"]))
@@ -106,24 +107,26 @@ def parse_truckin_database(
         if song_slug not in songs:
             songs[song_slug] = Song(slug=song_slug, title=title)
 
-        notes = str(row["set_notes"] or "").lower()
-        set_number = 3 if "encore" in notes else 1
         setlist_id = int(row["setlist_id"])
+        setlists_by_concert[int(row["concert_id"])].add(setlist_id)
         by_setlist[setlist_id].append(
             (
                 show_slug,
                 song_slug,
                 bool(int(row["segue"])),
-                set_number,
                 int(row["position"]),
             ),
         )
 
+    set_numbers: dict[int, int] = {}
+    for setlist_ids in setlists_by_concert.values():
+        for set_number, setlist_id in enumerate(sorted(setlist_ids), start=1):
+            set_numbers[setlist_id] = set_number
+
     for setlist_id in sorted(by_setlist):
         items = by_setlist[setlist_id]
-        for idx, (show_slug, song_slug, segue, set_number, position) in enumerate(
-            items
-        ):
+        set_number = set_numbers[setlist_id]
+        for idx, (show_slug, song_slug, segue, position) in enumerate(items):
             segue_into = items[idx + 1][1] if segue and idx + 1 < len(items) else None
             perfs.append(
                 Performance(

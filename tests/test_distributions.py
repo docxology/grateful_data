@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from src.analysis import distributions
+from src.integration.reconcile import build_compendium
 
 
 def test_numeric_summary_reports_robust_percentiles():
@@ -13,6 +14,26 @@ def test_numeric_summary_reports_robust_percentiles():
     assert summary.p90 == 61.2
     assert summary.maximum == 100
     assert summary.iqr == 2
+
+
+def test_numeric_summary_empty_and_empty_compendium():
+    summary = distributions.summarize_numeric([])
+    assert summary.n == 0
+    assert summary.to_dict() == {
+        "n": 0,
+        "minimum": 0.0,
+        "p25": 0.0,
+        "median": 0.0,
+        "mean": 0.0,
+        "p75": 0.0,
+        "p90": 0.0,
+        "maximum": 0.0,
+        "stdev": 0.0,
+        "iqr": 0.0,
+    }
+    report = distributions.performance_distribution(build_compendium())
+    assert report.per_show == summary
+    assert report.n_zero_performance_shows == 0
 
 
 def test_concentration_summary_identifies_pareto_skew():

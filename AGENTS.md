@@ -123,7 +123,9 @@ uv run --extra dev pytest tests/ --cov=src --cov-fail-under=90
 ```
 
 Dev tooling (`pytest`, `pytest-cov`, `hypothesis`) lives in the `dev` extra, so
-`--extra dev` is required on a fresh environment. Run the pipeline first as
+`--extra dev` is required on a fresh environment. GitHub Actions runs this
+same gate on pushes and pull requests via
+[`.github/workflows/tests.yml`](.github/workflows/tests.yml). Run the pipeline first as
 well: the manuscript-token test reads `output/reports/*.json`, so a bare
 checkout fails that test until the report stages have run.
 
