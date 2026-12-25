@@ -26,7 +26,7 @@ PLAN: list[dict] = [
     },
     {
         "source": "setlistfm_gd",
-        "endpoint": "https://api.setlist.fm/rest/1.0/artist/bd6ad4a/setlists",
+        "endpoint": "https://api.setlist.fm/rest/1.0/artist/6faa7ca7-0d99-4a5e-bfa6-1fd5037520c6/setlists",
         "auth": "Setlist.fm API key (SETLISTFM_API_KEY)",
         "rate_limit": "2 req/s",
     },

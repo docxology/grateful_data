@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 from pathlib import Path
 
@@ -81,7 +82,12 @@ def enrich_venue_geo(
     seed_dir: Path,
     out_rows: list[dict] | None = None,
 ) -> list[dict]:
-    """Build ``venue_geo.json`` rows with 100% venue coverage."""
+    """Build ``venue_geo.json`` rows with 100% venue coverage.
+
+    Venues with an unknown/non-US state fall back to a deterministic synthetic
+    point derived from the slug (``geo_basis == "synthetic"``) and the region
+    ``"Unknown"``. The fallback never claims a US state-centroid region.
+    """
     geo = _load_seed_geo(seed_dir)
     rows: list[dict] = []
     for venue in comp.venues:
@@ -103,14 +109,16 @@ def enrich_venue_geo(
                 {"venue_slug": venue.slug, "lat": lat, "lon": lon, "region": region}
             )
         else:
-            # Non-US or unknown — use country centroid fallback (deterministic hash)
-            h = abs(hash(venue.slug)) % 10000
+            # Non-US or unknown state: deterministic placeholder, explicitly flagged.
+            digest = hashlib.sha256(venue.slug.encode("utf-8")).digest()
+            h = int.from_bytes(digest[:4], "big") % 10000
             rows.append(
                 {
                     "venue_slug": venue.slug,
                     "lat": 39.0 + (h % 100) / 1000.0,
                     "lon": -98.0 + (h // 100) / 1000.0,
-                    "region": "West",
+                    "region": "Unknown",
+                    "geo_basis": "synthetic",
                 }
             )
     rows.sort(key=lambda r: r["venue_slug"])

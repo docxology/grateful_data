@@ -2,7 +2,8 @@
 
 The convention in our shows.json is that ``set_number`` 1 and 2 are the two
 regular sets and the highest ``set_number`` in a show is the encore. We mark
-that *operationally* here by finding the max ``set_number`` per show.
+that *operationally* here by finding the max ``set_number`` per show, but only
+for shows with more than one distinct set (single-set shows have no encore).
 """
 
 from __future__ import annotations
@@ -44,13 +45,16 @@ def closer_frequency(compendium: Compendium) -> dict[str, int]:
 
 
 def encore_frequency(compendium: Compendium) -> dict[str, int]:
-    """How often each song appeared in the highest-numbered set of a show."""
-    max_set_per_show: dict[str, int] = defaultdict(int)
+    """How often each song appeared in the highest-numbered set of a multi-set show."""
+    sets_per_show: dict[str, set[int]] = defaultdict(set)
     for p in compendium.performances:
-        max_set_per_show[p.show_slug] = max(max_set_per_show[p.show_slug], p.set_number)
+        sets_per_show[p.show_slug].add(p.set_number)
+    max_set_per_show = {
+        slug: max(sets) for slug, sets in sets_per_show.items() if len(sets) > 1
+    }
     counter: Counter[str] = Counter()
     for p in compendium.performances:
-        if p.set_number == max_set_per_show[p.show_slug]:
+        if p.set_number == max_set_per_show.get(p.show_slug):
             counter[p.song_slug] += 1
     return dict(sorted(counter.items(), key=lambda kv: (-kv[1], kv[0])))
 

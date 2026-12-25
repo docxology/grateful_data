@@ -109,7 +109,6 @@ def _merge_gap_shows(
     for perf in extra_perfs:
         if perf.show_slug not in shows_with_perf:
             primary_perfs.append(perf)
-            shows_with_perf.add(perf.show_slug)
 
 
 def merge_archival(inputs: MergeInputs) -> tuple[Compendium, MergeReport]:
@@ -364,7 +363,11 @@ def merge_archival(inputs: MergeInputs) -> tuple[Compendium, MergeReport]:
         except OSError as exc:
             report.skipped.append(f"internet_archive_lma: {exc}")
 
-        slf_payloads = fetch_setlistfm_shows(max_pages=inputs.setlistfm_max_pages)
+        try:
+            slf_payloads = fetch_setlistfm_shows(max_pages=inputs.setlistfm_max_pages)
+        except OSError as exc:
+            report.skipped.append(f"setlistfm_gd: {exc}")
+            slf_payloads = []
         if slf_payloads:
             slf_shows, slf_venues, slf_songs, slf_perfs = parse_setlistfm_batch(
                 slf_payloads

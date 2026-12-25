@@ -49,6 +49,53 @@ def test_positions_views(compendium):
     assert sum(e.values()) >= 1
 
 
+def test_encore_frequency_skips_single_set_shows():
+    from src.integration.reconcile import Compendium
+    from src.models import Performance
+
+    one_set = Compendium(
+        performances=(
+            Performance(
+                show_slug="1969-02-27@fillmore_west",
+                song_slug="dark_star",
+                set_number=1,
+                position=1,
+            ),
+            Performance(
+                show_slug="1969-02-27@fillmore_west",
+                song_slug="st_stephen",
+                set_number=1,
+                position=2,
+            ),
+        )
+    )
+    assert positions.encore_frequency(one_set) == {}
+
+    multi_set = Compendium(
+        performances=(
+            Performance(
+                show_slug="1977-05-08@barton_hall",
+                song_slug="scarlet_begonias",
+                set_number=1,
+                position=1,
+            ),
+            Performance(
+                show_slug="1977-05-08@barton_hall",
+                song_slug="fire_on_the_mountain",
+                set_number=2,
+                position=1,
+            ),
+            Performance(
+                show_slug="1977-05-08@barton_hall",
+                song_slug="truckin",
+                set_number=3,
+                position=1,
+            ),
+        )
+    )
+    assert positions.encore_frequency(multi_set) == {"truckin": 1}
+
+
 def test_stationary_distribution_sums_to_one(compendium):
     tm = transitions.fit(compendium)
     pi = stationary.compute(tm)
