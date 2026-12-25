@@ -11,7 +11,7 @@ from typing import Any
 
 from ..sources import setlistfm
 
-GD_MBID = "bd6ad4a"  # Grateful Dead artist id fragment on setlist.fm
+GD_MBID = "6faa7ca7-0d99-4a5e-bfa6-1fd5037520c6"  # Grateful Dead MusicBrainz ID
 
 
 def fetch_setlistfm_shows(

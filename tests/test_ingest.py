@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+import os
+import subprocess
+import sys
 from pathlib import Path
 
 import pytest
@@ -45,6 +48,62 @@ def test_merge_archival_offline_mini(mini_vendor):
     assert report.entity_counts["shows"] >= 2
     assert len(comp.performances) >= 2
     assert len(comp.citations) >= 1
+
+
+def test_enrich_venue_geo_flags_unknown_fallback(tmp_path):
+    from src.ingest.geo_enrich import enrich_venue_geo
+    from src.integration.reconcile import Compendium
+    from src.models import Venue
+
+    comp = Compendium(
+        venues=(
+            Venue(
+                slug="alexandra_palace_london",
+                name="Alexandra Palace",
+                city="London",
+                state_or_region="",
+            ),
+            Venue(
+                slug="fillmore_west",
+                name="Fillmore West",
+                city="San Francisco",
+                state_or_region="CA",
+            ),
+        )
+    )
+    rows = enrich_venue_geo(comp, seed_dir=tmp_path)
+    by_slug = {row["venue_slug"]: row for row in rows}
+    assert by_slug["alexandra_palace_london"]["region"] != "West"
+    assert by_slug["alexandra_palace_london"]["geo_basis"] == "synthetic"
+    assert by_slug["fillmore_west"]["region"] == "West"
+    assert by_slug["fillmore_west"]["lat"] == 36.116203
+
+
+def test_enrich_venue_geo_deterministic_across_hash_seeds():
+    code = (
+        "import json;"
+        "from pathlib import Path;"
+        "from src.integration.reconcile import Compendium;"
+        "from src.ingest.geo_enrich import enrich_venue_geo;"
+        "from src.models import Venue;"
+        "comp = Compendium(venues=(Venue('alexandra_palace_london', "
+        "'Alexandra Palace', 'London', ''),));"
+        "print(json.dumps(enrich_venue_geo(comp, "
+        "seed_dir=Path('/nonexistent-geo-seed'))))"
+    )
+    outputs = []
+    for seed in ("1", "2"):
+        env = {**os.environ, "PYTHONHASHSEED": seed}
+        result = subprocess.run(
+            [sys.executable, "-c", code],
+            cwd=Path(__file__).resolve().parents[1],
+            capture_output=True,
+            text=True,
+            env=env,
+            check=True,
+        )
+        outputs.append(result.stdout.strip())
+    assert outputs[0] == outputs[1]
 
 
 def test_write_archival_round_trip(tmp_path, mini_vendor):

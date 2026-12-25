@@ -34,10 +34,10 @@ def truckin_vendor_db(tmp_path: Path) -> Path:
         CREATE TABLE setlist (id INTEGER PRIMARY KEY, concert_id INTEGER, notes TEXT);
         CREATE TABLE setlistsong (id INTEGER PRIMARY KEY, setlist_id INTEGER, song_id INTEGER, "order" INTEGER, transition INTEGER);
         INSERT INTO venue VALUES (1, 'Fillmore West', 'San Francisco', 'CA', 'US');
-        INSERT INTO song VALUES (1, 'Dark Star');
+        INSERT INTO song VALUES (1, 'Dark Star'), (2, 'St. Stephen');
         INSERT INTO concert VALUES (1, 1, '1969-02-27');
         INSERT INTO setlist VALUES (1, 1, '');
-        INSERT INTO setlistsong VALUES (1, 1, 1, 1, 0);
+        INSERT INTO setlistsong VALUES (1, 1, 1, 1, 0), (2, 1, 2, 2, 0);
         """
     )
     conn.commit()
@@ -95,7 +95,8 @@ def test_truckin_gap_fill_merges(monkeypatch, truckin_vendor_db):
     )
     assert "truckin_through_time_sqlite" in report.sources_used
     assert report.ingest_stats.get("truckin_gap_shows", 0) >= 1
-    assert len(comp.performances) >= 1
+    gap_rows = [p for p in comp.performances if p.show_slug.startswith("1969-02-27")]
+    assert len(gap_rows) == 2
 
 
 def test_merge_gratefulstats_probe(monkeypatch):

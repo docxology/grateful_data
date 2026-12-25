@@ -17,7 +17,7 @@ from _bootstrap import ensure_project_root
 
 ROOT = ensure_project_root()
 
-from src.ingest.build import build_archival_compendium  # noqa: E402
+from src.ingest.build import SEED_DIR, build_archival_compendium  # noqa: E402
 from src.ingest.geo_enrich import enrich_venue_geo  # noqa: E402
 from src.ingest.write_archival_seed import compendium_to_seed_files  # noqa: E402
 
@@ -119,7 +119,7 @@ def render_markdown(payload: dict[str, object]) -> str:
 
 def _write_online_candidate(candidate_dir: Path, report_dir: Path) -> dict[str, object]:
     compendium, report = build_archival_compendium(online=True)
-    geo_rows = enrich_venue_geo(compendium)
+    geo_rows = enrich_venue_geo(compendium, seed_dir=SEED_DIR)
     compendium_to_seed_files(compendium, candidate_dir, geo_rows)
     payload = {
         "built_at": report.built_at,

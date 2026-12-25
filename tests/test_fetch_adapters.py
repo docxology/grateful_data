@@ -113,8 +113,10 @@ def test_fetch_cmu_from_fixture_cache(tmp_path, monkeypatch):
 def test_setlistfm_max_pages_zero_paginates(monkeypatch):
     monkeypatch.setenv("SETLISTFM_API_KEY", "test-key")
     pages_fetched: list[int] = []
+    urls: list[str] = []
 
     def fake_urlopen(req, timeout=60):
+        urls.append(req.full_url)
         page = int(req.full_url.rsplit("p=", 1)[-1])
 
         class Resp:
@@ -140,6 +142,10 @@ def test_setlistfm_max_pages_zero_paginates(monkeypatch):
     rows = fetch_setlistfm_shows(max_pages=0, sleep_s=0.0)
     assert len(rows) == 1
     assert pages_fetched == [1, 2]
+    assert all(
+        "/rest/1.0/artist/6faa7ca7-0d99-4a5e-bfa6-1fd5037520c6/setlists" in url
+        for url in urls
+    )
 
 
 def test_fetch_lma_recordings_httpserver(httpserver, monkeypatch):

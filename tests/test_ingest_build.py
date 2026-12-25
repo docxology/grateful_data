@@ -12,6 +12,7 @@ from src.ingest.build import (
     ensure_gdshowsdb_vendor,
     write_archival_snapshot,
 )
+from src.ingest.gdshowsdb_yaml import load_gdshowsdb_vendor
 from src.ingest.merge_sources import (
     MergeInputs,
     merge_archival,
@@ -94,6 +95,99 @@ def test_merge_gap_shows_appends_missing():
     _merge_gap_shows(shows, perfs, [extra_show], extra_perfs)
     assert len(shows) == 2
     assert any(p.segue_into for p in perfs)
+
+
+def test_merge_gap_shows_keeps_all_performances_for_gap_show():
+    primary_show = Show(
+        slug=canonical_show_id(date(1977, 5, 8), "barton_hall"),
+        date=date(1977, 5, 8),
+        venue_slug="barton_hall",
+    )
+    gap_show = Show(
+        slug=canonical_show_id(date(1969, 2, 27), "fillmore_west"),
+        date=date(1969, 2, 27),
+        venue_slug="fillmore_west",
+    )
+    perfs = [
+        Performance(
+            show_slug=primary_show.slug,
+            song_slug="scarlet_begonias",
+            set_number=1,
+            position=1,
+        )
+    ]
+    extra_perfs = [
+        Performance(
+            show_slug=gap_show.slug,
+            song_slug="dark_star",
+            set_number=1,
+            position=1,
+        ),
+        Performance(
+            show_slug=gap_show.slug,
+            song_slug="st_stephen",
+            set_number=1,
+            position=2,
+        ),
+        Performance(
+            show_slug=gap_show.slug,
+            song_slug="ripple",
+            set_number=2,
+            position=1,
+        ),
+        Performance(
+            show_slug=primary_show.slug,
+            song_slug="truckin",
+            set_number=1,
+            position=2,
+        ),
+    ]
+    shows = [primary_show]
+    _merge_gap_shows(shows, perfs, [gap_show], extra_perfs)
+    gap_rows = [p for p in perfs if p.show_slug == gap_show.slug]
+    assert [(p.set_number, p.position) for p in gap_rows] == [
+        (1, 1),
+        (1, 2),
+        (2, 1),
+    ]
+    assert [p.song_slug for p in perfs if p.show_slug == primary_show.slug] == [
+        "scarlet_begonias"
+    ]
+
+
+def test_setlistfm_error_recorded_as_skipped(monkeypatch):
+    monkeypatch.setenv("SETLISTFM_API_KEY", "test-key")
+    monkeypatch.setattr(
+        "src.ingest.fetch_internet_archive.fetch_lma_recordings",
+        lambda max_rows=0: (),
+    )
+
+    def boom(*_args, **_kwargs):
+        raise OSError("setlistfm unavailable")
+
+    monkeypatch.setattr("src.ingest.merge_sources.fetch_setlistfm_shows", boom)
+    dump = load_gdshowsdb_vendor(FIXTURE_VENDOR)
+    comp, report = merge_archival(
+        MergeInputs(
+            gdshows_dump=dump,
+            curated_seed_dir=SEED_DIR,
+            online=True,
+            skip_truckin=True,
+            skip_cmu=True,
+            skip_cmu_lyrics=True,
+            skip_whitegum=True,
+            skip_wikipedia=True,
+            skip_maximinus=True,
+            skip_bibliography=True,
+            skip_dead_net=True,
+            skip_dead_net_songs=True,
+            skip_gratefulstats=True,
+        )
+    )
+    assert any(
+        s.startswith("setlistfm_gd: setlistfm unavailable") for s in report.skipped
+    )
+    assert len(comp.shows) >= 2
 
 
 def test_merge_people_dedupes_by_name():

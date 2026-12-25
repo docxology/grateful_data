@@ -7,9 +7,10 @@
   },
   {
     "venue_slug": "aarhus_university_aarhus",
-    "lat": 39.094,
-    "lon": -97.99,
-    "region": "West"
+    "lat": 39.093,
+    "lon": -97.996,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "academy_of_music_new_york",
@@ -49,9 +50,10 @@
   },
   {
     "venue_slug": "afterthought_pender_auditorium_vancouver",
-    "lat": 39.093,
-    "lon": -97.963,
-    "region": "West"
+    "lat": 39.051,
+    "lon": -97.945,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "aladdin_theater_las_vegas",
@@ -67,9 +69,10 @@
   },
   {
     "venue_slug": "alexandra_palace_london",
-    "lat": 39.06,
-    "lon": -97.951,
-    "region": "West"
+    "lat": 39.067,
+    "lon": -97.977,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "alfond_arena_u_of_maine_orono",
@@ -421,9 +424,10 @@
   },
   {
     "venue_slug": "beat_club_bremen",
-    "lat": 39.095,
-    "lon": -97.939,
-    "region": "West"
+    "lat": 39.035,
+    "lon": -97.922,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "beaver_hall_portland",
@@ -451,9 +455,10 @@
   },
   {
     "venue_slug": "bickershaw_festival_wigan",
-    "lat": 39.069,
-    "lon": -97.903,
-    "region": "West"
+    "lat": 39.029,
+    "lon": -97.963,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "big_nig_s_house_san_jose",
@@ -499,15 +504,17 @@
   },
   {
     "venue_slug": "bob_marley_performing_arts_center_kingston",
-    "lat": 39.021,
-    "lon": -97.918,
-    "region": "West"
+    "lat": 39.06,
+    "lon": -97.914,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "bob_marley_performing_arts_center_montego_bay",
-    "lat": 39.038,
-    "lon": -97.953,
-    "region": "West"
+    "lat": 39.092,
+    "lon": -97.97,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "boise_pavillion_boise",
@@ -721,9 +728,10 @@
   },
   {
     "venue_slug": "canadian_national_exhibition_stadium_toronto",
-    "lat": 39.022,
-    "lon": -97.984,
-    "region": "West"
+    "lat": 39.049,
+    "lon": -97.942,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "candlestick_park_san_francisco",
@@ -913,9 +921,10 @@
   },
   {
     "venue_slug": "chateau_d_herouville_herouville",
-    "lat": 39.069,
-    "lon": -97.926,
-    "region": "West"
+    "lat": 39.062,
+    "lon": -97.908,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "cheetah_new_york",
@@ -949,9 +958,10 @@
   },
   {
     "venue_slug": "city_hall_newcastle",
-    "lat": 39.048,
-    "lon": -97.944,
-    "region": "West"
+    "lat": 39.054,
+    "lon": -97.92,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "city_island_harrisburg",
@@ -973,9 +983,10 @@
   },
   {
     "venue_slug": "civic_auditorium_omaha",
-    "lat": 39.027,
-    "lon": -97.997,
-    "region": "West"
+    "lat": 39.066,
+    "lon": -97.917,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "civic_auditorium_san_antonio",
@@ -1033,9 +1044,10 @@
   },
   {
     "venue_slug": "civic_hall_rotterdam",
-    "lat": 39.044,
-    "lon": -97.974,
-    "region": "West"
+    "lat": 39.066,
+    "lon": -97.956,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "cleveland_convention_center_cleveland",
@@ -1069,9 +1081,10 @@
   },
   {
     "venue_slug": "club_melk_weg_amsterdam",
-    "lat": 39.025,
-    "lon": -97.991,
-    "region": "West"
+    "lat": 39.049,
+    "lon": -97.972,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "cobo_arena_detroit",
@@ -1165,9 +1178,10 @@
   },
   {
     "venue_slug": "concertgebouw_amsterdam",
-    "lat": 39.062,
-    "lon": -97.993,
-    "region": "West"
+    "lat": 39.035,
+    "lon": -97.941,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "continental_ballroom_santa_clara",
@@ -1183,15 +1197,17 @@
   },
   {
     "venue_slug": "copps_coliseum_hamilton",
-    "lat": 39.053,
-    "lon": -97.921,
-    "region": "West"
+    "lat": 39.066,
+    "lon": -97.99,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "coronation_park_toronto",
-    "lat": 39.09,
-    "lon": -97.912,
-    "region": "West"
+    "lat": 39.022,
+    "lon": -97.929,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "cotterell_gym_colgate_university_hamilton",
@@ -1285,9 +1301,10 @@
   },
   {
     "venue_slug": "dante_s_inferno_vancouver",
-    "lat": 39.027,
-    "lon": -97.936,
-    "region": "West"
+    "lat": 39.089,
+    "lon": -97.958,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "david_mead_field_house_allegheny_college_meadville",
@@ -1369,9 +1386,10 @@
   },
   {
     "venue_slug": "deutsches_museum_halle_munich",
-    "lat": 39.046,
-    "lon": -97.911,
-    "region": "West"
+    "lat": 39.091,
+    "lon": -97.983,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "devore_field_southwestern_college_chula_vista",
@@ -1393,9 +1411,10 @@
   },
   {
     "venue_slug": "dijon_dijon",
-    "lat": 39.025,
-    "lon": -97.982,
-    "region": "West"
+    "lat": 39.013,
+    "lon": -97.907,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "dillon_gym_princeton_university_princeton",
@@ -1495,15 +1514,17 @@
   },
   {
     "venue_slug": "empire_pool_london",
-    "lat": 39.017,
-    "lon": -97.984,
-    "region": "West"
+    "lat": 39.03,
+    "lon": -97.934,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "empire_pool_wembley",
-    "lat": 39.024,
-    "lon": -97.944,
-    "region": "West"
+    "lat": 39.094,
+    "lon": -97.915,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "empire_studios_los_angeles",
@@ -1555,9 +1576,10 @@
   },
   {
     "venue_slug": "fairgrounds_lille",
-    "lat": 39.006,
-    "lon": -97.982,
-    "region": "West"
+    "lat": 39.015,
+    "lon": -97.995,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "family_dog_denver",
@@ -1591,9 +1613,10 @@
   },
   {
     "venue_slug": "festhalle_frankfurt",
-    "lat": 39.057,
-    "lon": -97.907,
-    "region": "West"
+    "lat": 39.085,
+    "lon": -97.936,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "feyline_field_tempe",
@@ -1615,9 +1638,10 @@
   },
   {
     "venue_slug": "field_house_seneca_college_toronto",
-    "lat": 39.095,
-    "lon": -97.944,
-    "region": "West"
+    "lat": 39.045,
+    "lon": -97.972,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "fieldhouse_university_of_iowa_iowa_city",
@@ -1699,15 +1723,17 @@
   },
   {
     "venue_slug": "forum_theater_copenhagen",
-    "lat": 39.086,
-    "lon": -97.992,
-    "region": "West"
+    "lat": 39.079,
+    "lon": -97.968,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "forum_theatre_copenhagen",
-    "lat": 39.022,
-    "lon": -97.981,
-    "region": "West"
+    "lat": 39.005,
+    "lon": -97.975,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "foss_hill_wesleyan_university_middletown",
@@ -1855,9 +1881,10 @@
   },
   {
     "venue_slug": "gizah_sound_and_light_theater_cairo",
-    "lat": 39.035,
-    "lon": -97.92,
-    "region": "West"
+    "lat": 39.039,
+    "lon": -97.965,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "glen_helen_regional_park_devore",
@@ -1957,21 +1984,24 @@
   },
   {
     "venue_slug": "grote_zaal_de_doelen_rotterdam",
-    "lat": 39.08,
-    "lon": -97.928,
-    "region": "West"
+    "lat": 39.002,
+    "lon": -97.913,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "gruga_halle_essen",
-    "lat": 39.024,
-    "lon": -97.996,
-    "region": "West"
+    "lat": 39.0,
+    "lon": -97.922,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "grugahalle_essen",
-    "lat": 39.07,
-    "lon": -98.0,
-    "region": "West"
+    "lat": 39.054,
+    "lon": -97.979,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "gulfstream_park_racetrack_hallandale",
@@ -2053,9 +2083,10 @@
   },
   {
     "venue_slug": "haywood_bandstand_vancouver",
-    "lat": 39.001,
-    "lon": -97.914,
-    "region": "West"
+    "lat": 39.034,
+    "lon": -97.974,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "hec_s_edmundson_pavilion_university_of_washington_seattle",
@@ -2119,9 +2150,10 @@
   },
   {
     "venue_slug": "hippodrome_de_pantin_paris",
-    "lat": 39.063,
-    "lon": -97.988,
-    "region": "West"
+    "lat": 39.026,
+    "lon": -97.947,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "hippy_hill_golden_gate_park_san_francisco",
@@ -2131,15 +2163,17 @@
   },
   {
     "venue_slug": "hjk",
-    "lat": 39.085,
-    "lon": -97.943,
-    "region": "West"
+    "lat": 39.069,
+    "lon": -97.962,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "hjk_unknown",
-    "lat": 39.021,
-    "lon": -97.991,
-    "region": "West"
+    "lat": 39.048,
+    "lon": -97.91,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "hofheinz_pavilion_houston",
@@ -2161,9 +2195,10 @@
   },
   {
     "venue_slug": "holly_wood_newcastle_under_lyme_leycett",
-    "lat": 39.078,
-    "lon": -97.957,
-    "region": "West"
+    "lat": 39.073,
+    "lon": -97.97,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "hollywood_bowl_hollywood",
@@ -2227,9 +2262,10 @@
   },
   {
     "venue_slug": "i_c_c_berlin",
-    "lat": 39.067,
-    "lon": -97.901,
-    "region": "West"
+    "lat": 39.071,
+    "lon": -97.968,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "i_d_e_s_hall_pescadero",
@@ -2287,9 +2323,10 @@
   },
   {
     "venue_slug": "internationales_congress_centrum_berlin",
-    "lat": 39.028,
-    "lon": -97.975,
-    "region": "West"
+    "lat": 39.018,
+    "lon": -97.907,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "irvine_auditorium_university_of_pennsylvania_philadelphia",
@@ -2317,21 +2354,24 @@
   },
   {
     "venue_slug": "istadium_stockholm",
-    "lat": 39.032,
-    "lon": -97.972,
-    "region": "West"
+    "lat": 39.022,
+    "lon": -97.948,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "jahrhundert_halle_frankfurt",
-    "lat": 39.084,
-    "lon": -97.901,
-    "region": "West"
+    "lat": 39.019,
+    "lon": -97.924,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "jahrhunderthalle_frankfurt",
-    "lat": 39.07,
-    "lon": -97.976,
-    "region": "West"
+    "lat": 39.009,
+    "lon": -97.932,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "jai_alai_fronton_miami",
@@ -2359,9 +2399,10 @@
   },
   {
     "venue_slug": "johanneshov_isstadion_stockholm",
-    "lat": 39.083,
-    "lon": -97.904,
-    "region": "West"
+    "lat": 39.014,
+    "lon": -97.939,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "john_f_kennedy_stadium_philadelphia",
@@ -2413,21 +2454,24 @@
   },
   {
     "venue_slug": "kingswood_music_theater_toronto",
-    "lat": 39.014,
-    "lon": -97.907,
-    "region": "West"
+    "lat": 39.092,
+    "lon": -97.933,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "kingswood_music_theatre_maple",
-    "lat": 39.033,
-    "lon": -97.91,
-    "region": "West"
+    "lat": 39.098,
+    "lon": -97.973,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "kingswood_theater_maple",
-    "lat": 39.014,
-    "lon": -97.929,
-    "region": "West"
+    "lat": 39.038,
+    "lon": -97.918,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "kirby_fieldhouse_lafayette_college_easton",
@@ -2455,9 +2499,10 @@
   },
   {
     "venue_slug": "kongresssaal_deutsches_museum_munich",
-    "lat": 39.08,
-    "lon": -97.986,
-    "region": "West"
+    "lat": 39.087,
+    "lon": -97.984,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "kpix_tv_studios_san_francisco",
@@ -2509,9 +2554,10 @@
   },
   {
     "venue_slug": "laguna_seca",
-    "lat": 39.022,
-    "lon": -97.959,
-    "region": "West"
+    "lat": 39.026,
+    "lon": -97.939,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "laguna_seca_raceway_monterey",
@@ -2527,9 +2573,10 @@
   },
   {
     "venue_slug": "laguna_seca_unknown",
-    "lat": 39.027,
-    "lon": -97.976,
-    "region": "West"
+    "lat": 39.093,
+    "lon": -97.901,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "lakefront_arena_new_orleans",
@@ -2569,9 +2616,10 @@
   },
   {
     "venue_slug": "lille_fairgrounds_lille",
-    "lat": 39.02,
-    "lon": -97.937,
-    "region": "West"
+    "lat": 39.033,
+    "lon": -97.961,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "lindley_meadow_golden_gate_park_san_francisco",
@@ -2605,9 +2653,10 @@
   },
   {
     "venue_slug": "location_unknown",
-    "lat": 39.038,
-    "lon": -97.959,
-    "region": "West"
+    "lat": 39.091,
+    "lon": -97.906,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "loma_prieta_room_student_union_san_jose_state_university_san_jose",
@@ -2659,9 +2708,10 @@
   },
   {
     "venue_slug": "lyceum_london",
-    "lat": 39.078,
-    "lon": -97.939,
-    "region": "West"
+    "lat": 39.02,
+    "lon": -97.976,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "lyric_theater_baltimore",
@@ -2821,9 +2871,10 @@
   },
   {
     "venue_slug": "mcmahon_stadium_calgary",
-    "lat": 39.076,
-    "lon": -97.999,
-    "region": "West"
+    "lat": 39.02,
+    "lon": -97.957,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "mcnichols_arena_denver",
@@ -2851,9 +2902,10 @@
   },
   {
     "venue_slug": "melk_weg_amsterdam",
-    "lat": 39.073,
-    "lon": -97.934,
-    "region": "West"
+    "lat": 39.095,
+    "lon": -97.974,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "melodyland_theatre_anaheim",
@@ -3115,9 +3167,10 @@
   },
   {
     "venue_slug": "musikhalle_hamburg",
-    "lat": 39.099,
-    "lon": -97.949,
-    "region": "West"
+    "lat": 39.065,
+    "lon": -97.982,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "nashville_municipal_auditorium_nashville",
@@ -3193,9 +3246,10 @@
   },
   {
     "venue_slug": "o_keefe_centre_toronto",
-    "lat": 39.027,
-    "lon": -97.918,
-    "region": "West"
+    "lat": 39.031,
+    "lon": -97.938,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "oakland_alameda_co_coliseum_oakland",
@@ -3283,27 +3337,31 @@
   },
   {
     "venue_slug": "olympia_halle_munich",
-    "lat": 39.086,
-    "lon": -97.993,
-    "region": "West"
+    "lat": 39.096,
+    "lon": -97.938,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "olympia_paris",
-    "lat": 39.033,
-    "lon": -97.98,
-    "region": "West"
+    "lat": 39.081,
+    "lon": -97.939,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "olympia_theater_paris",
-    "lat": 39.052,
-    "lon": -97.919,
-    "region": "West"
+    "lat": 39.031,
+    "lon": -97.909,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "olympiahalle_munich",
-    "lat": 39.054,
-    "lon": -97.991,
-    "region": "West"
+    "lat": 39.088,
+    "lon": -97.929,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "olympic_center_lake_placid",
@@ -3397,21 +3455,24 @@
   },
   {
     "venue_slug": "p_n_e_agradome_vancouver",
-    "lat": 39.043,
-    "lon": -97.912,
-    "region": "West"
+    "lat": 39.015,
+    "lon": -97.979,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "p_n_e_coliseum_vancouver",
-    "lat": 39.04,
-    "lon": -97.963,
-    "region": "West"
+    "lat": 39.012,
+    "lon": -97.949,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "p_n_e_garden_auditorium_vancouver",
-    "lat": 39.065,
-    "lon": -97.944,
-    "region": "West"
+    "lat": 39.083,
+    "lon": -97.957,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "palace_of_fine_arts_theatre_san_francisco",
@@ -3427,15 +3488,17 @@
   },
   {
     "venue_slug": "palais_des_sports_paris",
-    "lat": 39.093,
-    "lon": -97.969,
-    "region": "West"
+    "lat": 39.005,
+    "lon": -97.951,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "palau_dels_esports_de_barcelona_barcelona",
-    "lat": 39.083,
-    "lon": -97.962,
-    "region": "West"
+    "lat": 39.068,
+    "lon": -97.934,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "palm_gardens_new_york",
@@ -3487,9 +3550,10 @@
   },
   {
     "venue_slug": "parc_des_expositions_dijon",
-    "lat": 39.066,
-    "lon": -97.921,
-    "region": "West"
+    "lat": 39.042,
+    "lon": -97.927,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "park_west_ski_resort_salt_lake_city",
@@ -3565,9 +3629,10 @@
   },
   {
     "venue_slug": "pershing_municipal_auditorium_lincoln",
-    "lat": 39.099,
-    "lon": -97.988,
-    "region": "West"
+    "lat": 39.005,
+    "lon": -97.99,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "philadelphia_civic_center_philadelphia",
@@ -3637,9 +3702,10 @@
   },
   {
     "venue_slug": "place_ville_marie_montreal",
-    "lat": 39.04,
-    "lon": -97.984,
-    "region": "West"
+    "lat": 39.029,
+    "lon": -97.954,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "playboy_club_los_angeles",
@@ -3649,15 +3715,17 @@
   },
   {
     "venue_slug": "playhouse_theater_edinburgh",
-    "lat": 39.08,
-    "lon": -97.949,
-    "region": "West"
+    "lat": 39.068,
+    "lon": -97.99,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "playhouse_theatre_edinburgh",
-    "lat": 39.096,
-    "lon": -97.988,
-    "region": "West"
+    "lat": 39.053,
+    "lon": -97.934,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "polo_field_golden_gate_park_san_francisco",
@@ -3751,27 +3819,31 @@
   },
   {
     "venue_slug": "radio_luxembourg_luxembourg",
-    "lat": 39.004,
-    "lon": -97.977,
-    "region": "West"
+    "lat": 39.019,
+    "lon": -97.942,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "radio_luxembourg_xlux",
-    "lat": 39.052,
-    "lon": -97.965,
-    "region": "West"
+    "lat": 39.053,
+    "lon": -97.924,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "rainbow_theater_london",
-    "lat": 39.036,
-    "lon": -97.988,
-    "region": "West"
+    "lat": 39.003,
+    "lon": -97.927,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "rainbow_theatre_london",
-    "lat": 39.039,
-    "lon": -97.939,
-    "region": "West"
+    "lat": 39.071,
+    "lon": -97.986,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "rancho_olompali_novato",
@@ -3853,9 +3925,10 @@
   },
   {
     "venue_slug": "rheinhalle_dusseldorf",
-    "lat": 39.075,
-    "lon": -97.968,
-    "region": "West"
+    "lat": 39.07,
+    "lon": -97.996,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "rhode_island_auditorium_providence",
@@ -3961,9 +4034,10 @@
   },
   {
     "venue_slug": "rock_pile_toronto",
-    "lat": 39.043,
-    "lon": -97.967,
-    "region": "West"
+    "lat": 39.023,
+    "lon": -97.987,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "roosevelt_stadium_jersey_city",
@@ -4393,9 +4467,10 @@
   },
   {
     "venue_slug": "son_et_lumiere_theater_giza",
-    "lat": 39.009,
-    "lon": -97.916,
-    "region": "West"
+    "lat": 39.076,
+    "lon": -97.933,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "southern_illinois_university_mississippi_river_festival_edwardsville",
@@ -4447,9 +4522,10 @@
   },
   {
     "venue_slug": "sporthalle_hamburg",
-    "lat": 39.078,
-    "lon": -97.901,
-    "region": "West"
+    "lat": 39.071,
+    "lon": -97.973,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "sports_and_music_center_indianapolis",
@@ -4459,15 +4535,17 @@
   },
   {
     "venue_slug": "sports_palace_barcelona",
-    "lat": 39.029,
-    "lon": -97.981,
-    "region": "West"
+    "lat": 39.002,
+    "lon": -97.97,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "sportsahala_hamburg",
-    "lat": 39.094,
-    "lon": -97.952,
-    "region": "West"
+    "lat": 39.095,
+    "lon": -97.908,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "spreckles_temple_of_music_bandshell_golden_gate_park_san_francisco",
@@ -4495,9 +4573,10 @@
   },
   {
     "venue_slug": "st_john_s_arena_columbus",
-    "lat": 39.004,
-    "lon": -97.955,
-    "region": "West"
+    "lat": 39.071,
+    "lon": -97.994,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "st_louis_arena_st_louis",
@@ -4537,21 +4616,24 @@
   },
   {
     "venue_slug": "stadt_halle_bremen",
-    "lat": 39.002,
-    "lon": -97.992,
-    "region": "West"
+    "lat": 39.031,
+    "lon": -97.983,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "stadthalle_iv_bremen",
-    "lat": 39.045,
-    "lon": -97.901,
-    "region": "West"
+    "lat": 39.097,
+    "lon": -97.907,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "stakladen_cafeteria_aarhus_university_aarhus",
-    "lat": 39.041,
-    "lon": -97.924,
-    "region": "West"
+    "lat": 39.094,
+    "lon": -97.928,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "stanislaus_county_fairgrounds_turlock",
@@ -4663,9 +4745,10 @@
   },
   {
     "venue_slug": "studio_rehersal_unknown",
-    "lat": 39.066,
-    "lon": -97.912,
-    "region": "West"
+    "lat": 39.05,
+    "lon": -97.999,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "sullivan_stadium_foxboro",
@@ -4795,9 +4878,10 @@
   },
   {
     "venue_slug": "the_hippodrome_paris",
-    "lat": 39.004,
-    "lon": -97.91,
-    "region": "West"
+    "lat": 39.057,
+    "lon": -97.95,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "the_hippodrome_san_diego",
@@ -4933,9 +5017,10 @@
   },
   {
     "venue_slug": "the_strand_lyceum_london",
-    "lat": 39.069,
-    "lon": -97.995,
-    "region": "West"
+    "lat": 39.081,
+    "lon": -97.953,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "the_summit_houston",
@@ -4957,9 +5042,10 @@
   },
   {
     "venue_slug": "the_zenith_paris",
-    "lat": 39.08,
-    "lon": -97.911,
-    "region": "West"
+    "lat": 39.014,
+    "lon": -97.972,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "thee_club_los_angeles",
@@ -4999,27 +5085,31 @@
   },
   {
     "venue_slug": "tivoli_concert_hall_copenhagen",
-    "lat": 39.0,
-    "lon": -97.916,
-    "region": "West"
+    "lat": 39.03,
+    "lon": -97.921,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "tivoli_gardens_copenhagen",
-    "lat": 39.066,
-    "lon": -97.959,
-    "region": "West"
+    "lat": 39.054,
+    "lon": -97.96,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "tivoli_theater_copenhagen",
-    "lat": 39.019,
-    "lon": -97.95,
-    "region": "West"
+    "lat": 39.068,
+    "lon": -97.963,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "tivoli_theatre_copenhagen",
-    "lat": 39.055,
-    "lon": -97.915,
-    "region": "West"
+    "lat": 39.041,
+    "lon": -97.962,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "tompkins_square_park_new_york",
@@ -5281,15 +5371,17 @@
   },
   {
     "venue_slug": "walter_kbel_halle_rsselsheim",
-    "lat": 39.054,
-    "lon": -97.937,
-    "region": "West"
+    "lat": 39.068,
+    "lon": -97.924,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "walter_koebel_halle_russelsheim",
-    "lat": 39.035,
-    "lon": -97.989,
-    "region": "West"
+    "lat": 39.064,
+    "lon": -97.912,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "war_memorial_aud_rochester",
@@ -5329,9 +5421,10 @@
   },
   {
     "venue_slug": "wembley_arena_london",
-    "lat": 39.037,
-    "lon": -97.973,
-    "region": "West"
+    "lat": 39.081,
+    "lon": -98.0,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "west_gym_harpur_college_binghamton",
@@ -5389,9 +5482,10 @@
   },
   {
     "venue_slug": "winnipeg_fairgrounds_winnipeg",
-    "lat": 39.077,
-    "lon": -97.909,
-    "region": "West"
+    "lat": 39.044,
+    "lon": -97.977,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "winteriand_arena_san_francisco",
@@ -5449,15 +5543,17 @@
   },
   {
     "venue_slug": "youth_pavilion_expo_67_montreal",
-    "lat": 39.024,
-    "lon": -97.997,
-    "region": "West"
+    "lat": 39.069,
+    "lon": -97.992,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "znith_paris_paris",
-    "lat": 39.069,
-    "lon": -97.975,
-    "region": "West"
+    "lat": 39.095,
+    "lon": -97.946,
+    "region": "Unknown",
+    "geo_basis": "synthetic"
   },
   {
     "venue_slug": "zoo_amphitheater_oklahoma_city",

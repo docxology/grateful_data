@@ -39,7 +39,7 @@ SEED_FILE_CONTRACT: dict[str, tuple[tuple[str, ...], tuple[str, ...]]] = {
         ("show_slug", "author", "sentiment", "summary", "source_url", "kind"),
         (),
     ),
-    "venue_geo.json": (("venue_slug", "lat", "lon", "region"), ()),
+    "venue_geo.json": (("venue_slug", "lat", "lon", "region"), ("geo_basis",)),
     "performances.json": (
         ("show_slug", "song_slug", "set_number", "position"),
         ("segue_into", "notes"),
