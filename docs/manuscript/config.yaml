@@ -40,3 +40,10 @@ render:
 llm:
   translations:
     enabled: false
+
+files:
+  - "standard_overview.md"
+  - "01_introduction.md"
+  - "05_conclusion.md"
+  - "07_honesty_boundary.md"
+  - "99_references.md"

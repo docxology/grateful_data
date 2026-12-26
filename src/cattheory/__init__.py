@@ -71,3 +71,5 @@ __all__ = [
     "yoneda_bijection_count",
     "yoneda_embed",
 ]
+
+__version__ = "1.0.0"

@@ -50,3 +50,5 @@ SOURCES = (
     seed_bundle,
 )
 """All registered source modules, in canonical ordering."""
+
+__version__ = "1.0.0"
