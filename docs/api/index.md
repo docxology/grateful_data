@@ -1,4 +1,4 @@
-# API index — compliance-grateful_data
+# API index — grateful_data
 
 Generated-by-hand starting point; refine with the repository's real public API.
 

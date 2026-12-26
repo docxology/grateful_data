@@ -1,4 +1,4 @@
-# Verification — compliance-grateful_data
+# Verification — grateful_data
 
 Run these checks from a clean checkout:
 
