@@ -3,3 +3,5 @@
 from . import compose, figures, panels, style
 
 __all__ = ["compose", "figures", "panels", "style"]
+
+__version__ = "1.0.0"

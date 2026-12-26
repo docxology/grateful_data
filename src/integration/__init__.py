@@ -9,3 +9,5 @@ __all__ = [
     "build_compendium",
     "canonicalize_alias",
 ]
+
+__version__ = "1.0.0"
