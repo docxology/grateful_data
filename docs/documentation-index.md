@@ -1,4 +1,4 @@
-# Documentation index — compliance-grateful_data
+# Documentation index — grateful_data
 
 | Document | Purpose |
 | --- | --- |
