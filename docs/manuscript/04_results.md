@@ -719,7 +719,7 @@ by performance weight.
 <!-- alt: Large multi-panel mosaic summarizing the active compendium tier -->
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.98\textwidth]{../../output/figures/mosaic.png}
+\includegraphics[width=0.88\textwidth]{../../output/figures/mosaic.png}
 \caption{Total mosaic for the {{CORPUS_LABEL}}. Data source: selected
 registry-backed figures and top-line report values. Statistic: composite
 overview selected from the {{N_FIGURES}} validated figure outputs, grouped by
