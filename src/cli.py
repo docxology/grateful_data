@@ -1,14 +1,14 @@
 """Tiny query CLI over the bundled compendium.
 
-Usage::
+Run these examples from the repository root.
 
-    python -m projects.grateful_data.src.cli stats
-    python -m projects.grateful_data.src.cli song scarlet_begonias
-    python -m projects.grateful_data.src.cli show 1977-05-08@barton_hall_ithaca
-    python -m projects.grateful_data.src.cli person garcia
-    python -m projects.grateful_data.src.cli venue barton_hall_ithaca
-    python -m projects.grateful_data.src.cli provenance songs scarlet_begonias
-    python -m projects.grateful_data.src.cli list shows | songs | people | venues
+    python -m src.cli stats
+    python -m src.cli song scarlet_begonias
+    python -m src.cli show 1977-05-08@barton_hall_ithaca
+    python -m src.cli person garcia
+    python -m src.cli venue barton_hall_ithaca
+    python -m src.cli provenance songs scarlet_begonias
+    python -m src.cli list shows
 """
 
 from __future__ import annotations
@@ -257,7 +257,9 @@ def _cmd_provenance(comp, args) -> None:
 
 
 def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(description=__doc__)
+    parser = argparse.ArgumentParser(
+        description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter
+    )
     sub = parser.add_subparsers(dest="cmd", required=True)
     sub.add_parser("stats")
     sp = sub.add_parser("song")

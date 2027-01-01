@@ -4,7 +4,11 @@ from __future__ import annotations
 
 import io
 import json
+import os
+import shlex
+import subprocess
 import sys
+from pathlib import Path
 
 import numpy as np
 import pytest
@@ -238,6 +242,36 @@ def test_cli_parser_help_works():
     parser = build_parser()
     args = parser.parse_args(["stats"])
     assert args.cmd == "stats"
+
+
+def test_cli_help_examples_run_from_standalone_checkout():
+    def run_module(*args):
+        result = subprocess.run(
+            [sys.executable, "-E", "-B", "-m", "src.cli", *args],
+            cwd=Path(__file__).resolve().parents[1],
+            env={**os.environ, "GRATEFUL_DATA_TIER": "seed"},
+            stdout=subprocess.PIPE,
+            text=True,
+            check=True,
+            timeout=30,
+        )
+        return result.stdout
+
+    help_text = run_module("--help")
+    assert "projects.grateful_data" not in help_text
+    examples = [
+        shlex.split(line)
+        for line in help_text.splitlines()
+        if line.lstrip().startswith("python ")
+    ]
+    assert len(examples) == 7
+    assert {cmd[3] for cmd in examples} == {
+        "stats", "song", "show", "person", "venue", "provenance", "list"
+    }
+    assert ["python", "-m", "src.cli", "list", "shows"] in examples
+    for cmd in examples:
+        assert cmd[:3] == ["python", "-m", "src.cli"]
+        assert json.loads(run_module(*cmd[3:])), cmd
 
 
 def test_releases_loaded_into_compendium(compendium):

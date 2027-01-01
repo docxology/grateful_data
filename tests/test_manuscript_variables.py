@@ -51,8 +51,14 @@ def test_write_counts_includes_curated_overlay_fields(
     assert payload["TOP_SONG"] == "ripple"
 
 
-def test_find_template_root_from_private_checkout():
-    root = find_template_root(Path(__file__).resolve().parent.parent)
+def test_find_template_root_from_private_checkout(tmp_path, monkeypatch):
+    monkeypatch.delenv("TEMPLATE_REPO_ROOT", raising=False)
+    template = tmp_path / "template"
+    (template / "infrastructure" / "rendering").mkdir(parents=True)
+    project = tmp_path / "projects" / "docxology" / "grateful_data"
+    project.mkdir(parents=True)
+    root = find_template_root(project)
+    assert root == template
     assert (root / "infrastructure" / "rendering").is_dir()
 
 
