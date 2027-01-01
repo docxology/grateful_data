@@ -6,6 +6,11 @@ All notable changes to `grateful_data` are documented here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- CLI help now shows one runnable `python -m src.cli` command per line,
+  including a concrete `list shows` example for the standalone checkout.
+
 ## [1.0.0] - 2026-12-26
 
 ### Added
