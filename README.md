@@ -3,9 +3,10 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20482025.svg)](https://doi.org/10.5281/zenodo.20482025)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> **📦 Published v1.0.0** — archived on Zenodo (DOI [10.5281/zenodo.20482025](https://doi.org/10.5281/zenodo.20482025))
-> and released at [docxology/grateful_data](https://github.com/docxology/grateful_data/releases/tag/v1.0.0).
-> Cite via [`CITATION.cff`](CITATION.cff).
+The development version is **2027.01.02** (planned). Cite the
+[published v1.0.0 manuscript](https://doi.org/10.5281/zenodo.20482026)
+using [CITATION.cff](CITATION.cff). The [release](https://github.com/docxology/grateful_data/releases/tag/v1.0.0)
+preserves the corresponding source. The DOI badge above covers all versions.
 
 A modular, citation-bound data compendium for the Grateful Dead universe: shows,
 songs, performances, lyrics metadata, personnel timelines, recordings, venues,

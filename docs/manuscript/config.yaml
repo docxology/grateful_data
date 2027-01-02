@@ -1,7 +1,9 @@
+manuscript_dir: "docs/manuscript"
+
 paper:
   title: "The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation"
-  version: "1.0.0"
-  date: "2026-05-31"
+  version: "2027.01.02"
+  date: "Working draft (planned version 2027.01.02)"
 
 authors:
   - name: "Daniel Ari Friedman"
@@ -13,11 +15,17 @@ authors:
     corresponding: true
 
 publication:
-  doi: "10.5281/zenodo.20482025"           # concept DOI — stable citation (PDF cover, CITATION.cff, badge)
-  version_doi: "10.5281/zenodo.20482026"   # this v1.0.0 deposit
-  version_record: "https://zenodo.org/records/20482026"
+  release_status: "unreleased"
+  intended_version: "2027.01.02"
   github_repository: "docxology/grateful_data"
-  year: 2026
+
+project_config:
+  paper_archive:
+    version: "1.0.0"
+    date: "2026-05-31"
+    concept_doi: "10.5281/zenodo.20482025"
+    version_doi: "10.5281/zenodo.20482026"
+    version_record: "https://zenodo.org/records/20482026"
 
 metadata:
   license: "MIT"

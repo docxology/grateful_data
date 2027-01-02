@@ -2,9 +2,18 @@
 
 All notable changes to `grateful_data` are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
-[Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+[Calendar Versioning](https://calver.org/).
 
 ## [Unreleased]
+
+## [2027.01.02] (planned)
+
+### Changed
+
+- Use calendar versions for development and keep the published
+  [v1.0.0 manuscript](https://doi.org/10.5281/zenodo.20482026) as the preferred citation.
+- Distinguish the working manuscript from the archived edition in the
+  overview and publication metadata.
 
 ### Fixed
 

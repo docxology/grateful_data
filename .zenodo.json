@@ -3,7 +3,7 @@
   "upload_type": "publication",
   "publication_type": "article",
   "description": "A modular, citation-bound Grateful Dead data compendium integrating shows, songs, performances, personnel, venues, recordings, and reception across Setlist.fm, the Setlist Program, the CMU/Leone setlist archive, GDsets, gdshowsdb, the Internet Archive Live Music Archive, the Alex Allan lyric finder, the official band site, and reference sources (Wikipedia, Britannica, Dodd's annotated lyrics). Pairs the compendium with a category-theoretic interpretation in which performances are spans and setlists/lineups arise as functors from a time category. Lyric content is referenced by pointer only (no full lyric text).",
-  "version": "1.0.0",
+  "version": "2027.01.02",
   "license": "MIT",
   "creators": [
     {

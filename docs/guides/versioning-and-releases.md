@@ -1,11 +1,18 @@
 # Versioning and releases
 
-`grateful_data` uses Semantic Versioning (or CalVer `YYYY.MM.DD[.N]`). The version
-must agree in `pyproject.toml`, the package `__version__` when present,
-`CITATION.cff`, and the newest released `CHANGELOG.md` heading.
+The planned development version is **2027.01.02**. Use calendar versions
+(`YYYY.MM.DD` with an optional `.N` for a same-day revision). Match the
+version in `pyproject.toml`, package `__version__` declarations, citation and
+deposit metadata, the manuscript configuration and the planned changelog
+heading. Python normalizes this version to `2027.1.2` in `uv.lock`.
 
-Current version: `1.0.0`.
+The [v1.0.0 manuscript](https://doi.org/10.5281/zenodo.20482026) is the
+preferred citation. Its publication date and DOI stay with the archived
+edition. The [concept DOI](https://doi.org/10.5281/zenodo.20482025) covers
+all versions. When using development sources, also record the commit.
 
-Before release: regenerate derived docs, run tests, add release notes under
-`docs/releases/`, and tag only with maintainer authorization. Never move or
-delete tags or minted DOIs.
+Before release, run the [verification checks](../verification.md), rebuild
+the [manuscript](../rendering.md) in a disposable checkout and review the
+outputs. Add release notes under `docs/releases/` and date the changelog
+entry upon release. Tag only with maintainer authorization. Preserve earlier
+release tags, DOIs and archived reader files.
