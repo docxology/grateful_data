@@ -1,5 +1,15 @@
 # Overview
 
-**The Music Never Stopped: A Grateful Data Compendium with a Category-Theoretic Interpretation** (version 1.0.0).
+How often did one song lead into another at a Grateful Dead show? An
+ordered setlist can answer that question for a particular night. Comparing
+many nights also requires a way to recognize the same song under different
+names and to distinguish a missing entry from a break in the performance.
 
-This repository follows the docxology public-repository standard. Full tokenized manuscript sources are preserved alongside this overview and are hydrated by the repository's manuscript build; this offline standard manuscript lists the sections that require no token hydration and is regenerated with the repository metadata.
+This compendium links shows, songs and performances to their sources.
+The analysis examines repertoire, transitions between songs and changes in
+the lineup. The accompanying discussion explains which conclusions depend
+on the coverage of the surviving records.
+
+This working edition uses the planned source version 2027.01.02. The
+[published v1.0.0 edition](https://doi.org/10.5281/zenodo.20482026)
+remains available for citation.

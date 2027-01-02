@@ -8,6 +8,10 @@ Self-contained project (`docxology/grateful_data`). Run package commands
 from the repository root. The [documentation index](docs/README.md) explains
 the offline analysis and the separate pinned parent renderer.
 
+Keep secrets out of commits. Never force-push or move release tags. Use a
+disposable checkout for rendering so generated files cannot overwrite the
+tracked historical snapshots. Follow the [publication guide](docs/rendering.md).
+
 ## Architecture (two-layer, thin orchestrator)
 
 - `src/` — pure logic: schema, source parsers, integration, analysis, category theory, visualization panels.

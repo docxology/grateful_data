@@ -51,4 +51,4 @@ SOURCES = (
 )
 """All registered source modules, in canonical ordering."""
 
-__version__ = "1.0.0"
+__version__ = "2027.01.02"

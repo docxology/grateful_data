@@ -10,4 +10,4 @@ __all__ = [
     "canonicalize_alias",
 ]
 
-__version__ = "1.0.0"
+__version__ = "2027.01.02"

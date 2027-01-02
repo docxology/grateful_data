@@ -1,6 +1,9 @@
 # Getting started
 
-📦 Published v1.0.0 — archived on Zenodo (DOI 10.5281/zenodo.20482025) and released at docxology/gratefuldata. Cite via CITATION.cff.
+For the archived edition, see the [v1.0.0 manuscript](https://doi.org/10.5281/zenodo.20482026)
+and its [source release](https://github.com/docxology/grateful_data/releases/tag/v1.0.0).
+Use [CITATION.cff](../../CITATION.cff) for attribution and the
+[versioning guide](versioning-and-releases.md) for the development checkout.
 
 ## Run the local checks
 

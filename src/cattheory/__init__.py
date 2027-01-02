@@ -72,4 +72,4 @@ __all__ = [
     "yoneda_embed",
 ]
 
-__version__ = "1.0.0"
+__version__ = "2027.01.02"

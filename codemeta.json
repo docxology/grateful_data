@@ -4,11 +4,10 @@
   "name": "The Music Never Stopped — Grateful Data Compendium",
   "description": "Modular Grateful Dead data compendium with category-theoretic interpretation.",
   "license": "https://spdx.org/licenses/MIT.html",
-  "version": "1.0.0",
-  "datePublished": "2026-05-31",
+  "version": "2027.01.02",
   "codeRepository": "https://github.com/docxology/grateful_data",
   "programmingLanguage": "Python",
-  "runtimePlatform": "Python 3.10+",
+  "runtimePlatform": "Python 3.11+",
   "author": [
     {
       "@type": "Person",
