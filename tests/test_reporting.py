@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from src.reporting.dashboard import build_dashboard_html
+from src.reporting.explorer import build_explorer_html
 from src.reporting.entity_pages import write_entity_pages
 from src.reporting.song_pages import write_song_pages
 from src.viz.alluvial import build_alluvial, save_alluvial
@@ -65,3 +66,10 @@ def test_save_alluvial_writes_png(tmp_path, compendium):
     assert path is not None
     assert path.exists()
     assert path.stat().st_size > 0
+
+
+def test_explorer_csv_download_preserves_javascript_newline_escapes():
+    page = build_explorer_html()
+    expected = r'const blob = new Blob([lines.join("\n") + "\n"], { type: "text/csv" });'
+
+    assert expected in page
