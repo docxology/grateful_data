@@ -349,7 +349,7 @@ def build_explorer_html() -> str:
               const key = selected === "all" ? "shows" : selected;
               const cols = labels[key];
               const lines = [cols.join(",")].concat(filteredRows(key).map(row => cols.map(col => `"${String(row[col] ?? "").replaceAll('"', '""')}"`).join(",")));
-              const blob = new Blob([lines.join("\n") + "\n"], { type: "text/csv" });
+              const blob = new Blob([lines.join("\\n") + "\\n"], { type: "text/csv" });
               const url = URL.createObjectURL(blob);
               const a = document.createElement("a");
               a.href = url;
